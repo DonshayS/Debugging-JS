@@ -27,10 +27,8 @@
 **Commit**
 
 -After making your fixes, commit your changes using the message format: fix: root cause....
-
-
-******************************------------------------------------------------*******************
-Partner Application Activity
+**----------------------------------------------------**
+**Partner Application Activity**
 
 **Function Design**
 
@@ -63,5 +61,6 @@ Partner Application Activity
 -After completing the partner activity, prepare to discuss your strategies and observations.
 
 -Be ready to apply these skills in future assessments that involve debugging, writing reusable functions, and systematic error handling.
+
 
 -Reinforce the habit of using the Debug Ritual and consistent logging for all code.
